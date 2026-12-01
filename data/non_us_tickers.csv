@@ -186,8 +186,6 @@ BILI,Bilibili Inc.,China
 BIOT,Instinct Bio Technical Company Holdings Inc.,Japan
 BIOTW,Instinct Bio Technical Company Holdings Inc. Warrants,Japan
 BIOX,Bioceres Crop Solutions Corp.,Argentina
-BIP,Brookfield Infrastructure Partners LP Limited Partnership Units,Bermuda
-BIPC,Brookfield Infrastructure Corporation Brookfield Infrastructure Corporation,Canada
 BIPH,Brookfield Infrastructure Corporation 5.000%,Canada
 BIPI,BIP Bermuda Holdings I Limited 5.125% Perpetual,Bermuda
 BIPJ,Brookfield Infrastructure Corporation 7.250%,Canada
@@ -266,7 +264,6 @@ CCTG,CCSC Technology International Holdings Limited,Hong Kong
 CCU,Compania Cervecerias Unidas S.A.,Chile
 CD,Chaince Digital Holdings Inc.,China
 CDRO,Codere Online Luxembourg S.A.,Luxembourg
-CDROW,Codere Online Luxembourg S.A. Warrants,Luxembourg
 CDTG,CDT Environmental Technology Investment Holdings Limited,China
 CENN,Cenntro Inc.,New Zealand
 CGAU,Centerra Gold Inc.,Canada
@@ -358,6 +355,7 @@ CWCO,Consolidated Water Co. Ltd.,Cayman Islands
 CX,Cemex S.A.B. de C.V.,Mexico
 CYAB,Cyabra Inc.,Israel
 CYD,China Yuchai International Limited,Singapore
+CZZL,Cizzle Brands Corporation,Canada
 DAC,Danaos Corporation,Greece
 DAO,Youdao Inc.,China
 DAVA,Endava plc,United Kingdom
@@ -400,6 +398,7 @@ DRTSW,Alpha Tau Medical Ltd. Warrant,Israel
 DRUG,Bright Minds Biosciences Inc.,Canada
 DSAC,Daedalus Special Acquisition Corp.,Cayman Islands
 DSACU,Daedalus Special Acquisition Corp. Unit,Cayman Islands
+DSACW,Daedalus Special Acquisition Corp. Warrant,Cayman Islands
 DSC,DSC Holdings Ltd.,China
 DSGX,Descartes Systems Group Inc. (The),Canada
 DSWL,Deswell Industries Inc.,Macau
@@ -551,6 +550,7 @@ GITS,Global Interactive Technologies Inc.,South Korea
 GIXI,Gix Internet Ltd.,Israel
 GLBE,Global-E Online Ltd.,Israel
 GLBS,Globus Maritime Limited,Greece
+GLDI,UBS AG ETRACS Gold,Switzerland
 GLE,Global Engine Group Holding Limited,Hong Kong
 GLNG,Golar Lng Ltd,Bermuda
 GLRE,Greenlight Capital Re Ltd.,Cayman Islands
@@ -967,6 +967,7 @@ OGG,Osisko Gold Group Inc.,Canada
 OGGWZ,Osisko Gold Group Inc. Warrant expiring 5/27/2027,Canada
 OGI,Organigram Global Inc.,Canada
 OIO,OIO Group,Singapore
+OIOWW,OIO Group Warrants,Singapore
 OKYO,OKYO Pharma Limited,Guernsey
 OMAB,Grupo Aeroportuario del Centro Norte S.A.B. de C.V.,Mexico
 OMH,Ohmyhome Limited,Singapore
@@ -1002,7 +1003,6 @@ PAVS,Paranovus Entertainment Technology Ltd.,China
 PAX,Patria Investments Limited,Cayman Islands
 PAYP,PayPay Corporation,Japan
 PBA,Pembina Pipeline Corp.,Canada
-PBK,PowerBank Corporation,Canada
 PBM,Psyence Biomedical Ltd.,Canada
 PBMWW,Psyence Biomedical Ltd. Warrant,Canada
 PBR,Petroleo Brasileiro S.A. Petrobras,Brazil
@@ -1180,6 +1180,7 @@ SLGL,Sol-Gel Technologies Ltd.,Israel
 SLI,Standard Lithium Ltd.,Canada
 SLMT,Solmate Infrastructure Public Limited Company,Ireland
 SLN,Silence Therapeutics Plc,United Kingdom
+SLVO,UBS AG ETRACS Silver,Switzerland
 SLXN,Silexion Therapeutics Corp,Israel
 SLXNW,Silexion Therapeutics Corp Warrant,Israel
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored,Japan
@@ -1227,6 +1228,8 @@ STX,Seagate Technology Holdings PLC,Ireland
 SU,Suncor Energy Inc.,Canada
 SUGP,SU Group Holdings Limited,Hong Kong
 SUMA,SUMA Acquisition Corporation,Canada
+SUMAR,SUMA Acquisition Corporation Rights,Canada
+SUMAU,SUMA Acquisition Corporation Units,Canada
 SUPN,Supernus Inc.,United Kingdom
 SUPX,SuperX AI Technology Limited,Hong Kong
 SUZ,Suzano S.A.,Brazil
@@ -1329,6 +1332,7 @@ URGN,UroGen Pharma Ltd.,Israel
 UROY,Uranium Royalty Corp.,Canada
 USAS,Americas Gold and Silver Corporation,Canada
 USEA,United Maritime Corporation,Greece
+USOI,UBS AG ETRACS Crude Oil,Switzerland
 UTSI,UTStarcom Holdings Corp.,China
 UUUU,Energy Fuels Inc,Canada
 UXIN,Uxin Limited,China
