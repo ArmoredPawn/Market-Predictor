@@ -186,6 +186,7 @@ BILI,Bilibili Inc.,China
 BIOT,Instinct Bio Technical Company Holdings Inc.,Japan
 BIOTW,Instinct Bio Technical Company Holdings Inc. Warrants,Japan
 BIOX,Bioceres Crop Solutions Corp.,Argentina
+BIP,Brookfield Infrastructure Partners Inc.,Canada
 BIPH,Brookfield Infrastructure Corporation 5.000%,Canada
 BIPI,BIP Bermuda Holdings I Limited 5.125% Perpetual,Bermuda
 BIPJ,Brookfield Infrastructure Corporation 7.250%,Canada
@@ -202,7 +203,6 @@ BMM,Blue Moon Metals Inc.,Canada
 BMMX,Black Mammoth Metals Corporation,Canada
 BMO,Bank Of Montreal,Canada
 BMR,Beamr Imaging Ltd.,Israel
-BN,Brookfield Corporation,Canada
 BNH,Brookfield Finance Inc. 4.625%,Canada
 BNJ,Brookfield Finance Inc. 4.50% Perpetual,Canada
 BNR,Burning Rock Biotech Limited,China
@@ -257,7 +257,6 @@ CCEC,Capital Clean Energy Carriers Corp.,Greece
 CCEP,Coca-Cola Europacific Partners plc,United Kingdom
 CCG,Cheche Group Inc.,China
 CCGWW,Cheche Group Inc. Warrant,China
-CCHH,CCH Holdings Ltd,Malaysia
 CCJ,Cameco Corporation,Canada
 CCM,Concord Medical Services Holdings Limited,China
 CCTG,CCSC Technology International Holdings Limited,Hong Kong
@@ -425,7 +424,7 @@ EFXT,Enerflex Ltd,Canada
 EG,Everest Group Ltd.,Bermuda
 EGO,Eldorado Gold Corporation,Canada
 EH,EHang Holdings Limited,China
-EHGO,Eshallgo Inc.,China
+EHGO,Eshallgo International Inc,China
 EHLD,Euroholdings Ltd.,Greece
 EJH,E-Home Household Service Holdings Limited,China
 ELBM,Electra Battery Materials Corporation,Canada
@@ -474,9 +473,11 @@ EXK,Endeavour Silver Corporation,Canada
 EZGO,EZGO Technologies Ltd.,China
 FAMI,Farmmi Inc.,China
 FBGL,FBS Global Limited,Singapore
+FBLLU,Football Manager SPAC Inc. Units,Italy
 FBP,First BanCorp. New,Puerto Rico
 FCDH,Forcendra Holding Limited,Singapore
 FCHL,Fitness Champs Holdings Limited,Singapore
+FDVS,Foodverse Holding Limited,Malaysia
 FEBO,Fenbo Holdings Limited,Hong Kong
 FENG,Phoenix New Media Limited,China
 FER,Ferrovial N.V.,Netherlands
@@ -550,7 +551,6 @@ GITS,Global Interactive Technologies Inc.,South Korea
 GIXI,Gix Internet Ltd.,Israel
 GLBE,Global-E Online Ltd.,Israel
 GLBS,Globus Maritime Limited,Greece
-GLDI,UBS AG ETRACS Gold,Switzerland
 GLE,Global Engine Group Holding Limited,Hong Kong
 GLNG,Golar Lng Ltd,Bermuda
 GLRE,Greenlight Capital Re Ltd.,Cayman Islands
@@ -566,7 +566,6 @@ GOW,GOWell Energy Technology,Singapore
 GP,GreenPower Motor Company Inc.,Canada
 GPRK,Geopark Ltd,Bermuda
 GRAB,Grab Holdings Limited,Singapore
-GRABW,Grab Holdings Limited Warrant,Singapore
 GRAN,Grande Group Limited,Hong Kong
 GRCE,Grace Therapeutics Inc.,Canada
 GRFS,Grifols S.A.,Spain
@@ -899,7 +898,6 @@ NEXM,NexMetals Mining Corp.,Canada
 NEXN,Nexxen International Ltd.,Israel
 NEXR,Nexera Technologies Ltd,Israel
 NEXRW,Nexera Technologies Ltd Warrant,Israel
-NG,Novagold Resources Inc.,Canada
 NGEN,NervGen Pharma Corp.,Canada
 NGG,National Grid Transco PLC National Grid PLC (NEW),United Kingdom
 NGNE,Neurogene Inc.,Canada
@@ -932,7 +930,7 @@ NTR,Nutrien Ltd.,Canada
 NU,Nu Holdings Ltd.,Cayman Islands
 NUR,Nuran Wireless Inc.,Canada
 NVCR,NovoCure Limited,Jersey
-NVGS,Navigator Holdings Ltd.,Marshall Islands
+NVGS,Navigator Gas plc,Marshall Islands
 NVMI,Nova Ltd.,Israel
 NVO,Novo Nordisk A/S,Denmark
 NVS,Novartis AG,Switzerland
@@ -977,7 +975,7 @@ ONCY,Oncolytics Biotech Inc.,Canada
 ONEG,OneConstruction Group Limited,Hong Kong
 ONMD,OneMedNet Corp,United Kingdom
 ONMDW,OneMedNet Corp Warrant,United Kingdom
-OPHI,CollPlant Biotechnologies Ltd,Israel
+OPHI,OptiPhi Computing Ltd.,Israel
 OPRA,Opera Limited,Norway
 OPTH,Optimi Health Corp.,Canada
 OR,OR Royalties Inc.,Canada
@@ -1044,6 +1042,7 @@ PONO,Pono Capital Four Inc.,Cayman Islands
 PONOR,Pono Capital Four Inc. Rights,Cayman Islands
 PONOU,Pono Capital Four Inc. Units,Cayman Islands
 PONY,Pony AI Inc.,China
+POWB,PowerBank Corporation,Canada
 PPBT,Purple Biotech Ltd.,Israel
 PPCB,Propanc Biopharma Inc.,Australia
 PPTA,Perpetua Resources Corp.,Canada
@@ -1140,7 +1139,9 @@ SATL,Satellogic Inc.,Uruguay
 SATLW,Satellogic Inc. Warrant,Uruguay
 SB,Safe Bulkers Inc,Monaco
 SBFM,Sunshine Biopharma Inc.,Canada
+SBFMW,Sunshine Biopharma Inc. Warrant,Canada
 SBLK,Star Bulk Carriers Corp.,Greece
+SBMT,Silver Bow Mining Corp.,Canada
 SBS,Companhia de saneamento Basico Do Estado De Sao Paulo - Sabesp,Brazil
 SBSW,D/B/A Sibanye-Stillwater Limited,South Africa
 SCAG,Scage Future,China
@@ -1180,7 +1181,6 @@ SLGL,Sol-Gel Technologies Ltd.,Israel
 SLI,Standard Lithium Ltd.,Canada
 SLMT,Solmate Infrastructure Public Limited Company,Ireland
 SLN,Silence Therapeutics Plc,United Kingdom
-SLVO,UBS AG ETRACS Silver,Switzerland
 SLXN,Silexion Therapeutics Corp,Israel
 SLXNW,Silexion Therapeutics Corp Warrant,Israel
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored,Japan
@@ -1332,7 +1332,6 @@ URGN,UroGen Pharma Ltd.,Israel
 UROY,Uranium Royalty Corp.,Canada
 USAS,Americas Gold and Silver Corporation,Canada
 USEA,United Maritime Corporation,Greece
-USOI,UBS AG ETRACS Crude Oil,Switzerland
 UTSI,UTStarcom Holdings Corp.,China
 UUUU,Energy Fuels Inc,Canada
 UXIN,Uxin Limited,China
